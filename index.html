@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="身近な実験を通して、統計的学習の基本原理を体験するWebサイトです。">
+  <title>予測と学習の実験室</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span aria-hidden="true">◌</span> 予測と学習の実験室</a>
+    <div class="header-tools"><label class="theme-picker">配色 <select data-theme-select aria-label="カラーパレット"><option value="summer">夏空</option><option value="seaglass">青磁</option><option value="sunset">夕凪</option><option value="sand">白砂</option></select></label><span class="header-note">観察して、予想して、たしかめよう</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">小さな実験からはじめる統計的学習</p>
+        <h1>不確かさを、<br><em>考える手がかり</em>に。</h1>
+        <p>未来は、計算だけでは決まりません。それでも、観察したことからよい予想をつくる方法があります。四つの実験で、その手ざわりを確かめてみましょう。</p>
+        <a class="button primary" href="experiments/twenty-questions.html">最初の実験をはじめる <span>→</span></a>
+      </div>
+      <div class="hero-visual" aria-label="観察、予想、確認を表す図">
+        <div class="orbit orbit-a"><span>観察</span></div>
+        <div class="orbit orbit-b"><span>予想</span></div>
+        <div class="orbit orbit-c"><span>確認</span></div>
+        <div class="hero-center">?</div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="experiments-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPERIMENTS</p><h2 id="experiments-title">実験をえらぶ</h2></div>
+        <p>正解を読むページではありません。先に予想してから、動かしてみてください。</p>
+      </div>
+      <div class="experiment-grid">
+        <a class="experiment-card coral" href="experiments/twenty-questions.html">
+          <span class="number">01</span>
+          <div class="card-icon" aria-hidden="true">?</div>
+          <p class="tag">情報の量</p>
+          <h3>20の質問</h3>
+          <p>少ない質問で、隠れた数を特定します。「よい質問」が持つ情報の量を調べます。</p>
+          <span class="card-link">実験する →</span>
+        </a>
+        <a class="experiment-card blue" href="experiments/next-color.html">
+          <span class="number">02</span>
+          <div class="card-icon dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="tag">確率と予測</p>
+          <h3>次は何色？</h3>
+          <p>見えない袋から出る玉を観察して、次の色の確率を予想します。</p>
+          <span class="card-link">実験する →</span>
+        </a>
+        <a class="experiment-card yellow" href="experiments/fruit-sorter.html">
+          <span class="number">03</span><div class="card-icon" aria-hidden="true">◒</div>
+          <p class="tag">学習と未知の例</p><h3>くだもの仕分け機</h3>
+          <p>いくつかの例からルールを学び、まだ見たことのない例を予測します。</p>
+          <span class="card-link">実験する →</span>
+        </a>
+        <a class="experiment-card green" href="experiments/air-conditioner.html">
+          <span class="number">04</span><div class="card-icon" aria-hidden="true">≈</div>
+          <p class="tag">予測と制御</p><h3>教室の温度制御</h3>
+          <p>変わりつづける温度を予測しながら、快適な教室を保ちます。</p>
+          <span class="card-link">実験する →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="idea-strip">
+      <p class="eyebrow">ONE BIG IDEA</p>
+      <h2>AIの基礎にあるのは<br>「観察 → 予測 → 検証」の積み重ね。</h2>
+      <div class="cycle" aria-label="学習の循環">
+        <span>世界を<br><b>観察する</b></span><i>→</i><span>規則を<br><b>予想する</b></span><i>→</i><span>結果で<br><b>確かめる</b></span><i>↺</i>
+      </div>
+    </section>
+  </main>
+  <footer><p>予測と学習の実験室 — ブラウザで体験する統計的学習の基本原理</p></footer>
+</body>
+</html>
